@@ -1,0 +1,11 @@
+Artificial Intelligence (AI) is a field of computer science that focuses on creating intelligent machines capable of performing tasks that typically require human intelligence. Examples include natural language processing, image recognition, and decision-making systems.
+
+Machine Learning (ML) is a subset of AI that uses algorithms to learn patterns from data and make predictions without being explicitly programmed. Common applications include spam detection, recommendation systems, and fraud detection.
+
+Deep Learning is a specialized branch of ML that uses neural networks with multiple layers to process complex data like images, audio, and text. Popular architectures include Convolutional Neural Networks (CNNs) for image tasks and Recurrent Neural Networks (RNNs) or Transformers for language tasks.
+
+Cloud Computing enables on-demand access to computing resources such as servers, storage, and databases over the internet. It is often categorized into three service models: Infrastructure as a Service (IaaS), Platform as a Service (PaaS), and Software as a Service (SaaS).
+
+The Amazon River is the largest river in the world by discharge volume of water. It flows through several countries in South America, including Brazil and Peru. In contrast, the Nile River in Africa is considered the longest river by length.
+
+The Industrial and Commercial Bank of China (ICBC) is the largest bank in the world by total assets. However, JPMorgan Chase in the United States often leads in terms of market capitalization.

@@ -1,0 +1,23 @@
+# Core framework
+fastapi==0.111.0
+uvicorn==0.30.1
+
+# Environment variables
+python-dotenv==1.0.1
+
+# LangChain ecosystem
+langchain==0.2.14
+langchain-community==0.2.12
+langchain-google-genai==1.0.7
+
+# Vector database
+chromadb==0.5.3
+
+# Embeddings
+sentence-transformers==3.0.1
+
+# PDF and text loaders
+pypdf==4.2.0
+
+# Typing and validation
+pydantic==2.8.2
